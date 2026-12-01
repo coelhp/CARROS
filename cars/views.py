@@ -7,7 +7,7 @@ def cars_view(request):
     search = request.GET.get('search')
 
     if search:
-        cars = Car.objects.filter(model__contains=search)
+        cars = Car.objects.filter(model__icontains=search)
 
     return render(
         request,
