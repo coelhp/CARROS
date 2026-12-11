@@ -74,7 +74,7 @@ O projeto também serve como aplicação prática para compreender o ciclo de de
 * Configuração dos modelos para facilitar as operações administrativas.
 * Centralização do gerenciamento dos dados da aplicação.
 
-> **Observação:** a disponibilidade de cada funcionalidade depende da versão do projeto e das implementações presentes no repositório.
+> **Observação:** a disponibilidade de cada funcionalidade depende da versão do projeto e das implementações presentes no repositório. Estou fazendo updates mediante a evolução no curso.
 
 ## 💻 Tecnologias utilizadas
 
