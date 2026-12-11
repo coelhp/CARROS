@@ -1,5 +1,5 @@
 # Descritivo Geral: 
-## Estrutura Inicial do Projeto Django
+## Estrutura Inicial do Projeto Django ao ser criado
 
 Quando você executa o comando startproject, o Django cria uma estrutura inicial pronta para começar o desenvolvimento. A ideia é que você não precise configurar tudo do zero, o framework já traz várias facilidades, como usuários, sessões, grupos e permissões.
 
