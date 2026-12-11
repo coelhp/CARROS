@@ -71,15 +71,16 @@ Esse é um dos arquivos mais importantes do projeto. Ele concentra as configura�
 
 Entre outras coisas, ele define:
 
-aplicações instaladas;
-banco de dados;
-arquivos estáticos;
-templates;
-idioma;
-fuso horário;
-middleware;
-chave secreta;
-configurações de segurança.
+- aplicações instaladas;
+- banco de dados;
+- arquivos estáticos;
+- templates;
+- idioma;
+- fuso horário;
+- middleware;
+- chave secreta;
+- configurações de segurança.
+
 Um trecho importante é o INSTALLED_APPS:
 
 python
