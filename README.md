@@ -6,7 +6,7 @@ O projeto utiliza os recursos do framework Django para desenvolver uma aplicaç�
 
 Além dos conceitos fundamentais do desenvolvimento web com Django, o projeto explora funcionalidades como gerenciamento de inventário, geração de descrições de veículos com inteligência artificial e integração com PostgreSQL.
 
-## 📋 Sumário:
+## 📋 Sumário
 
 * [Sobre o projeto;](#-sobre-o-projeto)
 * [Funcionalidades;](#-funcionalidades)
@@ -22,7 +22,7 @@ Além dos conceitos fundamentais do desenvolvimento web com Django, o projeto ex
 * [Referências;](#-referências)
 * [Licença;](#-licença)
 
-## 🎯 Sobre o projeto:
+## 🎯 Sobre o projeto
 
 O **Carros** é um sistema web voltado ao gerenciamento de veículos, desenvolvido como projeto prático de aprendizado do framework Django.
 
@@ -32,9 +32,9 @@ O desenvolvimento reúne conceitos de programação em Python, orientação a ob
 
 O projeto também serve como aplicação prática para compreender o ciclo de desenvolvimento de um sistema web, desde a modelagem dos dados até a configuração do ambiente e a preparação para publicação em produção.
 
-## ✨ Funcionalidades:
+## ✨ Funcionalidades
 
-### 🚘 Gerenciamento de veículos:
+### 🚘 Gerenciamento de veículos
 
 * Cadastro de veículos.
 * Consulta e listagem dos veículos cadastrados.
@@ -44,31 +44,31 @@ O projeto também serve como aplicação prática para compreender o ciclo de de
 * Armazenamento e exibição de imagens.
 * Filtragem e ordenação de resultados.
 
-### 🏷️ Gerenciamento de marcas:
+### 🏷️ Gerenciamento de marcas
 
 * Cadastro e manutenção de marcas.
 * Associação entre veículos e suas respectivas marcas.
 * Organização dos dados por meio de relacionamentos entre modelos.
 
-### 🔐 Autenticação e controle de acesso:
+### 🔐 Autenticação e controle de acesso
 
 * Registro de usuários.
 * Login e logout.
 * Gerenciamento de sessões.
 * Restrição de acesso a funcionalidades conforme as regras de autenticação e autorização implementadas.
 
-### 📦 Controle de inventário:
+### 📦 Controle de inventário
 
 * Gerenciamento das informações relacionadas ao inventário de veículos.
 * Atualização automática de informações por meio de Django Signals, conforme os eventos definidos na aplicação.
 
-### 🤖 Integração com inteligência artificial:
+### 🤖 Integração com inteligência artificial
 
 * Integração com a API da OpenAI.
 * Possibilidade de geração automática de descrições para os veículos.
 * Utilização de informações dos automóveis para enriquecer sua apresentação na aplicação.
 
-### 🛠️ Interface administrativa:
+### 🛠️ Interface administrativa
 
 * Utilização do Django Admin para gerenciamento dos registros.
 * Configuração dos modelos para facilitar as operações administrativas.
@@ -76,7 +76,7 @@ O projeto também serve como aplicação prática para compreender o ciclo de de
 
 > **Observação:** a disponibilidade de cada funcionalidade depende da versão do projeto e das implementações presentes no repositório.
 
-## 💻 Tecnologias utilizadas:
+## 💻 Tecnologias utilizadas
 
 | Tecnologia       | Finalidade                                                           |
 | ---------------- | -------------------------------------------------------------------- |
@@ -93,7 +93,7 @@ O projeto também serve como aplicação prática para compreender o ciclo de de
 
 A lista representa as tecnologias associadas ao projeto. A disponibilidade e a configuração de cada dependência devem ser confirmadas nos arquivos do repositório.
 
-## 🧠 Conceitos aplicados:
+## 🧠 Conceitos aplicados
 
 Durante o desenvolvimento, são explorados conceitos importantes para a construção de aplicações web com Django.
 
@@ -129,7 +129,7 @@ Durante o desenvolvimento, são explorados conceitos importantes para a constru�
 * Configuração de banco de dados relacional.
 * Preparação para implantação em ambiente de produção.
 
-## ⚙️ Pré-requisitos:
+## ⚙️ Pré-requisitos
 
 Antes de executar o projeto, verifique se o ambiente possui:
 
@@ -142,7 +142,7 @@ Antes de executar o projeto, verifique se o ambiente possui:
 
 **Importante:** consulte o arquivo `requirements.txt` e as configurações do projeto para identificar as versões efetivamente utilizadas.
 
-## 🚀 Instalação e configuração:
+## 🚀 Instalação e configuração
 
 ### 1. Clone o repositório
 
@@ -231,7 +231,7 @@ python manage.py createsuperuser
 
 Siga as instruções exibidas no terminal para cadastrar as credenciais.
 
-## ▶️ Executando o projeto:
+## ▶️ Executando o projeto
 
 Após concluir a configuração, inicie o servidor de desenvolvimento:
 
@@ -253,7 +253,7 @@ Para interromper o servidor, pressione `Ctrl + C` no terminal.
 
 > O servidor iniciado pelo comando `runserver` é destinado ao desenvolvimento. Para disponibilizar a aplicação publicamente, utilize uma configuração apropriada para produção.
 
-## 📁 Estrutura do projeto:
+## 📁 Estrutura do projeto
 
 A estrutura abaixo é ilustrativa e deve ser ajustada para refletir os diretórios e arquivos efetivamente existentes no repositório.
 
@@ -299,7 +299,7 @@ carros/
 
 Os nomes entre sinais de `<` e `>` são marcadores ilustrativos, não diretórios que necessariamente existam no repositório.
 
-## 🗄️ Banco de dados:
+## 🗄️ Banco de dados
 
 O projeto contempla o uso de banco de dados relacional para persistir as informações de marcas e veículos.
 
@@ -309,7 +309,7 @@ No ambiente configurado com PostgreSQL, o banco de dados é responsável por arm
 
 As configurações de conexão devem ser definidas de acordo com o ambiente de execução, evitando a exposição de credenciais no código-fonte.
 
-## 🔑 Variáveis de ambiente:
+## 🔑 Variáveis de ambiente
 
 Para facilitar a configuração e aumentar a segurança, recomenda-se manter os parâmetros sensíveis fora do código-fonte.
 
@@ -341,7 +341,7 @@ Caso o projeto não implemente a leitura de variáveis de ambiente, será necess
 * Restrinja o acesso às credenciais do banco de dados.
 * Armazene a chave da OpenAI em uma variável de ambiente e evite registrá-la em logs.
 
-## 🔧 Possíveis melhorias:
+## 🔧 Possíveis melhorias
 
 Como evolução do projeto, algumas melhorias que podem ser consideradas são:
 
@@ -356,7 +356,7 @@ Como evolução do projeto, algumas melhorias que podem ser consideradas são:
 * Preparação de uma configuração de produção com servidor de aplicação e servidor web.
 * Monitoramento de erros e registro estruturado de eventos.
 
-## 📚 Referências:
+## 📚 Referências
 
 * [PycodeBR - Django Master](https://pycodebr.com.br/djangomaster-org/)
 * [Documentação oficial do Django](https://docs.djangoproject.com/)
@@ -364,7 +364,7 @@ Como evolução do projeto, algumas melhorias que podem ser consideradas são:
 * [Documentação oficial do PostgreSQL](https://www.postgresql.org/docs/)
 * [Documentação da API da OpenAI](https://platform.openai.com/docs/)
 
-## 📄 Licença:
+## 📄 Licença
 
 Este repositório foi desenvolvido no contexto de aprendizado do curso Django Master, da PycodeBR.
 
